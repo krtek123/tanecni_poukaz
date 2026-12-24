@@ -11,7 +11,7 @@ import streamlit.components.v1 as components
 # NASTAVENÍ
 # ==========================================
 BASE_DIR = Path(__file__).parent
-VOUCHER_PATH = BASE_DIR / "voucher.PNG"
+VOUCHER_PATH = BASE_DIR / "voucher.png"
 VIDEO_PATH = BASE_DIR / "lektorka.mp4"
 DOWNLOAD_NAME = "darkovy_poukaz_tanec.png"
 
